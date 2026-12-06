@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BankAccounts2App/1.0.0": {
+        "runtime": {
+          "BankAccounts2App.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BankAccounts2App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

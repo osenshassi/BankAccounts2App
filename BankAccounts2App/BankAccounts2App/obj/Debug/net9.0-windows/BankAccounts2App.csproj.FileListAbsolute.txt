@@ -1,0 +1,16 @@
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\bin\Debug\net9.0-windows\BankAccounts2App.exe
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\bin\Debug\net9.0-windows\BankAccounts2App.deps.json
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\bin\Debug\net9.0-windows\BankAccounts2App.runtimeconfig.json
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\bin\Debug\net9.0-windows\BankAccounts2App.dll
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\bin\Debug\net9.0-windows\BankAccounts2App.pdb
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.Form1.resources
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.csproj.GenerateResource.cache
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.GeneratedMSBuildEditorConfig.editorconfig
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.AssemblyInfoInputs.cache
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.AssemblyInfo.cs
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.csproj.CoreCompileInputs.cache
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.dll
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\refint\BankAccounts2App.dll
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.pdb
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\BankAccounts2App.genruntimeconfig.cache
+D:\cSharpProjects\BankAccounts2App\BankAccounts2App\obj\Debug\net9.0-windows\ref\BankAccounts2App.dll
